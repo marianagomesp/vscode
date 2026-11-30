@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #a8ce83;
+    font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    color: #333;
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+.urbanist-<uniquifier> {
+  font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+div.cabecalho {
+    max-width: 1400px;
+    margin: auto;
+    background-color: #dce9c9;
+
+
+}
+div.menu {
+    
+    gap: 30px;
+    justify-content: center;
+    word-spacing: 82px; 
+    align-items: flex-start;  
+}
+div.menu3 {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    align-items: center;
+   
+}
+header {
+    display: block;
+    align-items: center;
+    padding: 12px;
+  
+}
+
+div.cabecalho2 img {
+    width: 35px;
+    gap: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;  
+   
+}
+
+nav a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 16px;
+    justify-content: center;
+    flex: center;
+}
+
+div.nome {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 65px 50px 30px;
+}
+
+div.galeria {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 65px 50px 30px;
+
+}
+#galeria {
+    text-align: center;
+    background-color: white;
+}
+
+#galeria img {
+    width: 50%;
+    height: auto;
+}
+
+#galeria h1 {
+    font-size: 50px;
+    font-weight: normal;
+    margin-top: 30px;
+}
+
+#galeria h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+#galeria {
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 50px;
+}
+
+div.horarios {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 65px 90px;
+}
+#horario h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+#horario h3 {
+    font-size: 20px;
+    margin: 18px 0;
+}
+#horario p {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+div.modalidades {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 45px 90px;
+}
+#modalidades h2 {
+    max-width: 1400px;
+    font-size: 25px;
+    margin-bottom: px;
+}
+#modalidades ul {
+    background-color: #82b83e;
+    width: 200px;
+    padding: 12px;
+    list-style: none;
+}
+#modalidades li {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #333;
+}
+div.agenda {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 100px 90px 60px;
+}
+#agenda h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+div.agenda2 {
+    font-size: 20px;
+    line-height: 1.8;
+}
+div.sobrenos {
+    max-width: 1400px;
+    margin: auto;
+    background-color: white;
+    padding: 50px 90px 80px;
+}
+
+#sobrenos h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+#sobrenos p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+div.rodape {
+    max-width: 1400px;
+    margin: auto;
+    background-color: #82b83e;
+    padding: 25px;
+}
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+footer h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer img {
+    width: 110px;
+}
+.acessosrapidos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+.acessosrapidos a {
+    display: block;
+
+}
+   
+ 
+ .avalicao a {
+        align-items: center;
+    }
+.avalicao h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+.avalicao img {
+    width: 110px;
+  
+}
+
